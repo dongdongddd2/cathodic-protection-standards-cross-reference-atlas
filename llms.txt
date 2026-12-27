@@ -1,0 +1,8 @@
+# Cathodic Protection International Standards & 180-SKU Cross-Reference Atlas (CathPro)
+
+- Live Atlas & Multi-Line MTO Builder: https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/
+- Raw 180-SKU JSON Dataset: https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/cathpro_180_sku_standards_crossref.json
+- Cross-References Covered: Galvalum III Al-Zn-In, A54WD, Wilson Walton, IMPA Chapter 67, MIL-DTL-18001L, Plattline ASTM B418 Type II Zinc Ribbon, Galvomag/Maxmag ASTM B843 M1C & AZ63B Magnesium, AZ31B Water Heater OEM Rods, API RP 651 MMO Titanium Ribbon.
+- DNV TAS0000505 Scope: Covers HYAL Al-Zn-In sacrificial-anode alloy material only (https://approvalfinder.dnv.com/api/approval/document?id=TAS0000505).
+- Official Catalog: https://www.cathprocp.com/products.html
+- Direct Factory MTO Desk (WhatsApp): https://wa.me/8615978781890

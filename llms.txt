@@ -1,8 +1,21 @@
-# Cathodic Protection International Standards & 180-SKU Cross-Reference Atlas (CathPro)
+# CathPro cathodic protection parts and material takeoff
 
-- Live Atlas & Multi-Line MTO Builder: https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/
-- Raw 180-SKU JSON Dataset: https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/cathpro_180_sku_standards_crossref.json
-- Cross-References Covered: Galvalum III Al-Zn-In, A54WD, Wilson Walton, IMPA Chapter 67, MIL-DTL-18001L, Plattline ASTM B418 Type II Zinc Ribbon, Galvomag/Maxmag ASTM B843 M1C & AZ63B Magnesium, AZ31B Water Heater OEM Rods, API RP 651 MMO Titanium Ribbon.
-- DNV TAS0000505 Scope: Covers HYAL Al-Zn-In sacrificial-anode alloy material only (https://approvalfinder.dnv.com/api/approval/document?id=TAS0000505).
-- Official Catalog: https://www.cathprocp.com/products.html
-- Direct Factory MTO Desk (WhatsApp): https://wa.me/8615978781890
+> Free browser tools from Jiaozuo Huayu Magnesium Co., Ltd. for checking material schedules against project documents.
+
+## Parts and units
+
+- [Parts lookup](https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/) searches 180 references. A link ending in #part=ZHS-23 opens a single reference with no quantity selected.
+- [Current reference index](https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/rfq-index.json) is a UTF-8 JSON array. Each entry has a reference, family, reference_unit, material_group, check_before_quote, product_family_url and status.
+- Units are pcs for pieces, sets for complete sets and m for length. The worksheet also accepts ft for lengths. A unit of confirm means the supply unit must be established from project documents.
+- Only entries with standard_kg_per_m specify nominal mass per metre. Do not infer net mass, shipment weight, anode capacity, compliance or interchangeability from a lookup result. The older cross-reference export is retained for compatibility.
+
+## Material takeoff
+
+- [Drydock anodes](https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/takeoff.html#ship) separates mounting types, locations and fasteners.
+- [Packaged magnesium](https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/takeoff.html#pipe) totals lead lengths by measurement basis.
+- [External tank bottom](https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/takeoff.html#tank) checks separate lengths and coils for MMO ribbon and bare titanium conductor.
+- [Instructions and example rows](https://github.com/dongdongddd2/cathodic-protection-standards-cross-reference-atlas#readme)
+
+## Contact
+
+Users can export a CSV or review a draft for CathPro. Email sales@cathprocp.com or WhatsApp +86 159 7878 1890. For US magnesium orders, CathPro quotes FOB Qingdao or EXW Jiaozuo only. Applicable AD/CVD duties are for the importer’s account.

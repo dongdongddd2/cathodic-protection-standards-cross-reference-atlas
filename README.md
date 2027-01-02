@@ -14,17 +14,32 @@ Use **Try an example** for a worked schedule with a link to the source. The exam
 
 ## Working from a parts list
 
-The [reference index](./rfq-index.json) contains 180 entries. For instance, open [ZHS-23](https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/?via=ATLAS#part=ZHS-23) to check the required mounting details. Search terms such as A54WD and ASTM B843 help find related entries. Verify the drawing and material specification before making a substitution.
+The [reference index](./rfq-index.json) contains 215 entries. For instance, open [ZHS-23](https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/?via=ATLAS#part=ZHS-23) to check the required mounting details. Search terms such as A54WD and ASTM B843 help find related entries. Verify the drawing and material specification before making a substitution.
 
 To paste several lines, copy up to 100 rows from your spreadsheet without the heading row. Use the following column order.
 
 | Reference | Quantity | Unit | Details (optional) |
 | --- | ---: | --- | --- |
 | ZHS-23 | 30 | pcs | Confirm hole pattern against drawing |
-| HP-9D3 | 12 | sets | Confirm grade, cable and backfill |
-| ZR-03 | 245 | m | Confirm continuous lengths |
+| PKG-HP-32D5 | 12 | sets | Confirm grade, cable and backfill |
+| ZR-STD-II | 245 | m | Confirm continuous lengths |
 
 Enter whole counts for pieces and sets. Enter ribbon lengths in metres or feet. Use **Add by drawing** for custom items. Do not use a model number to infer electrochemical capacity or shipment weight. The older file `cathpro_180_sku_standards_crossref.json` is retained for compatibility. Use `rfq-index.json` for the current references and units.
+
+## What to include in a price request
+
+Give quantities, destination and required date for each lot. If your list uses an older code, check the suggested reference against the drawing before adding it.
+
+| Product | Details that affect the quotation |
+| --- | --- |
+| [Zinc ribbon](https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/?via=ATLAS#part=ZR-STD-II) | Specify the alloy type, section, steel core, mass basis, total length and longest run without a splice. Agree coil lengths before comparing prices. |
+| [Bare magnesium](https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/?via=ATLAS#part=HP-32D5) or [filled assemblies](https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/?via=ATLAS#part=PKG-HP-32D5) | Identify the alloy and drawing. For a filled bag, give the backfill, lead gauge, insulation and free length from the bag exit. Specify empty bags separately. |
+| Cast zinc anodes | Supply the alloy type, insert, fixing method, environment and drawing. Include soil or water resistivity if available. |
+| Aluminium anodes | Give original dimensions, insert drawing, hole centres, mounting and test requirements. A worn sample may understate the original size. |
+| [Water heater rods](https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/?via=ATLAS#part=WH-NA-S084) | Give the thread or stud, exposed length, diameter, access clearance, order quantity and required drinking-water approvals. |
+| [Monitoring accessories](https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/?via=ATLAS#part=CP-RE-CSE-PF) | Attach the wiring diagram. Specify terminals, shunt value, electrode environment and cable runs as applicable. |
+
+CathPro supplies heater rods and monitoring accessories. Ask for the maker and inspection records for the selected item. For steel-core zinc ribbon, the Jiaozuo plant’s [published production diagram, page 37](https://permit.mee.gov.cn/perxxgkinfo/syssb/xkgg/xkgg!downFilePng.action?datafileid=cc0a0427bd0643d6a22d95d413d783f9_43&fileType=pdffile&dataid=be4a5dae97844377b1b11cd1e39c1cc8) shows casting, hot extrusion, cooling, coiling and cutting. Confirm the specific section and inspection records with the quotation.
 
 ## Sharing a checked list
 

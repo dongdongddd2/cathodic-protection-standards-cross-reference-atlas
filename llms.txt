@@ -4,9 +4,9 @@
 
 ## Parts and units
 
-- [Parts lookup](https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/) searches 180 references. A link ending in #part=ZHS-23 opens a single reference with no quantity selected.
+- [Parts lookup](https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/) searches 215 references. A link ending in #part=ZHS-23 opens a single reference with no quantity selected.
 - [Current reference index](https://dongdongddd2.github.io/cathodic-protection-standards-cross-reference-atlas/rfq-index.json) is a UTF-8 JSON array. Each entry has a reference, family, reference_unit, material_group, check_before_quote, product_family_url and status.
-- Units are pcs for pieces, sets for complete sets and m for length. The worksheet also accepts ft for lengths. A unit of confirm means the supply unit must be established from project documents.
+- Units are pcs for pieces, sets for complete sets and m for length. The worksheet also accepts ft for lengths. A unit of confirm means the supply unit (pieces or sets) must be established from project documents.
 - Only entries with standard_kg_per_m specify nominal mass per metre. Do not infer net mass, shipment weight, anode capacity, compliance or interchangeability from a lookup result. The older cross-reference export is retained for compatibility.
 
 ## Material takeoff

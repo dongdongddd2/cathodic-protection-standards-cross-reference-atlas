@@ -19,3 +19,14 @@
 ## Contact
 
 Users can export a CSV or review a draft for CathPro. Email sales@cathprocp.com or WhatsApp +86 159 7878 1890. For US magnesium orders, CathPro quotes FOB Qingdao or EXW Jiaozuo only. Applicable AD/CVD duties are for the importer’s account.
+
+
+## CathPro V3 Verified Foundry & Engineering Guides (2027-01-02)
+- In-house manufacturing (`Manufacturer: CathPro`, Jiaozuo Huayu Magnesium Co., Ltd., Wuzhi, Jiaozuo, [MEE Permit](https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=getxxgkContent&dataid=be4a5dae97844377b1b11cd1e39c1cc8)): HYAL aluminum anodes ([DNV TAS0000505](https://approvalfinder.dnv.com/api/approval/document?id=TAS0000505) covers HYAL alloy material only, 2025-09-19 to 2030-09-18), ASTM B843 magnesium anodes, diamond zinc ribbon, cast zinc anodes, and non-hazardous CP test stations (`CP-TS-SS6` 11.5 kg, `CP-TS-SS8` 13.8 kg, `CP-TS-CS5` 14.2 kg, `CP-TS-AL5` 3.9 kg, `CP-TS-FL6` 16.5 kg).
+- Consolidated project supply (`Supplier: CathPro`): MMO titanium, HSCI, reference electrodes, coupons, junction boxes, Ex/smart telemetry test stations, and extruded water-heater rods.
+- [Al-Zn-In Foundry Audit Checklist](https://www.cathprocp.com/guides/aluminum-anode-foundry-audit-and-acceptance-checklist.html)
+- [Offshore Wind Monopile Stand-Off Anodes (<0.25 t)](https://www.cathprocp.com/guides/offshore-wind-monopile-standoff-aluminum-anode-dnv-rp-b401.html)
+- [300 mm Sheet Pile Pan Weld-On Aluminum Anodes](https://www.cathprocp.com/guides/steel-sheet-pile-pan-weld-on-aluminum-anode-fit-sizing.html)
+- [SWRO Intake & Water Box Anodes (≤35 °C)](https://www.cathprocp.com/guides/swro-intake-screen-and-heat-exchanger-waterbox-anode-selection.html)
+- [Desalination Shutdown Direct-Foundry Qualification](https://www.cathprocp.com/guides/desalination-outage-waterbox-anode-foundry-procurement.html)
+- [CP Test Station In-House Fabrication Checklist](https://www.cathprocp.com/guides/cathodic-protection-test-station-fabrication-and-buyer-checklist.html)
